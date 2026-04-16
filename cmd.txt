@@ -1,0 +1,34 @@
+Project Commands:
+
+Setup:
+1. install deps:python -m pip install -r requirements.txt
+
+Simple SUMO:
+1. static quick sim:python run_all.py --mode static --sim-only
+2. static gui sim:python run_all.py --gui --mode static --sim-only
+
+One Click:
+1. full pipeline run:python run_all.py
+2. sim only run:python run_all.py --sim-only
+3. dashboard only run:python run_all.py --skip-sim
+
+Run Modes:
+1. adaptive mode run:python run_all.py --mode adaptive
+2. static mode run:python run_all.py --mode static
+3. vision linked run:python run_all.py --mode vision_linked
+
+SUMO GUI:
+1. adaptive gui open:python run_all.py --gui --mode adaptive
+2. static gui open:python run_all.py --gui --mode static --sim-only
+3. env gui open:$env:SIM_GUI='1'; python simulation_module/sim_engine.py
+
+Simulation Only:
+1. default sim run:python simulation_module/sim_engine.py
+2. adaptive sim run:$env:SIM_MODE='adaptive'; python simulation_module/sim_engine.py
+3. static sim run:$env:SIM_MODE='static'; python simulation_module/sim_engine.py
+
+Frontend:
+1. dashboard ui run:streamlit run dashboard/app.py
+
+Vision API:
+1. api server run:uvicorn vision_module.vision_api:app --reload --port 8000

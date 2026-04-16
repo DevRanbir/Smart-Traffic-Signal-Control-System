@@ -1,0 +1,1667 @@
+{
+  "mode": "static",
+  "simulation_steps": 2753,
+  "wall_clock_seconds": 43.6,
+  "total_vehicles": 2000,
+  "total_delay": 16184,
+  "avg_delay_per_vehicle": 8.09,
+  "baseline_idle_time": 16184,
+  "ai_idle_time": 0,
+  "idle_time_saved": 16184,
+  "saved_co2_kg": 8.25,
+  "emission_factor": 0.00051,
+  "traffic_lights_count": 16,
+  "corridors": [],
+  "step_data": [
+    {
+      "step": 10,
+      "active_vehicles": 6,
+      "idle_vehicles": 1,
+      "total_delay": 10
+    },
+    {
+      "step": 20,
+      "active_vehicles": 11,
+      "idle_vehicles": 4,
+      "total_delay": 30
+    },
+    {
+      "step": 30,
+      "active_vehicles": 14,
+      "idle_vehicles": 2,
+      "total_delay": 59
+    },
+    {
+      "step": 40,
+      "active_vehicles": 17,
+      "idle_vehicles": 2,
+      "total_delay": 74
+    },
+    {
+      "step": 50,
+      "active_vehicles": 16,
+      "idle_vehicles": 5,
+      "total_delay": 115
+    },
+    {
+      "step": 60,
+      "active_vehicles": 19,
+      "idle_vehicles": 2,
+      "total_delay": 142
+    },
+    {
+      "step": 70,
+      "active_vehicles": 19,
+      "idle_vehicles": 9,
+      "total_delay": 185
+    },
+    {
+      "step": 80,
+      "active_vehicles": 20,
+      "idle_vehicles": 1,
+      "total_delay": 239
+    },
+    {
+      "step": 90,
+      "active_vehicles": 20,
+      "idle_vehicles": 5,
+      "total_delay": 264
+    },
+    {
+      "step": 100,
+      "active_vehicles": 24,
+      "idle_vehicles": 4,
+      "total_delay": 325
+    },
+    {
+      "step": 110,
+      "active_vehicles": 20,
+      "idle_vehicles": 4,
+      "total_delay": 357
+    },
+    {
+      "step": 120,
+      "active_vehicles": 23,
+      "idle_vehicles": 10,
+      "total_delay": 419
+    },
+    {
+      "step": 130,
+      "active_vehicles": 24,
+      "idle_vehicles": 8,
+      "total_delay": 491
+    },
+    {
+      "step": 140,
+      "active_vehicles": 19,
+      "idle_vehicles": 5,
+      "total_delay": 538
+    },
+    {
+      "step": 150,
+      "active_vehicles": 22,
+      "idle_vehicles": 9,
+      "total_delay": 610
+    },
+    {
+      "step": 160,
+      "active_vehicles": 22,
+      "idle_vehicles": 6,
+      "total_delay": 668
+    },
+    {
+      "step": 170,
+      "active_vehicles": 22,
+      "idle_vehicles": 6,
+      "total_delay": 710
+    },
+    {
+      "step": 180,
+      "active_vehicles": 24,
+      "idle_vehicles": 6,
+      "total_delay": 771
+    },
+    {
+      "step": 190,
+      "active_vehicles": 25,
+      "idle_vehicles": 4,
+      "total_delay": 811
+    },
+    {
+      "step": 200,
+      "active_vehicles": 24,
+      "idle_vehicles": 3,
+      "total_delay": 881
+    },
+    {
+      "step": 210,
+      "active_vehicles": 24,
+      "idle_vehicles": 2,
+      "total_delay": 907
+    },
+    {
+      "step": 220,
+      "active_vehicles": 20,
+      "idle_vehicles": 5,
+      "total_delay": 957
+    },
+    {
+      "step": 230,
+      "active_vehicles": 18,
+      "idle_vehicles": 3,
+      "total_delay": 1012
+    },
+    {
+      "step": 240,
+      "active_vehicles": 24,
+      "idle_vehicles": 4,
+      "total_delay": 1063
+    },
+    {
+      "step": 250,
+      "active_vehicles": 31,
+      "idle_vehicles": 8,
+      "total_delay": 1140
+    },
+    {
+      "step": 260,
+      "active_vehicles": 27,
+      "idle_vehicles": 3,
+      "total_delay": 1218
+    },
+    {
+      "step": 270,
+      "active_vehicles": 24,
+      "idle_vehicles": 10,
+      "total_delay": 1296
+    },
+    {
+      "step": 280,
+      "active_vehicles": 23,
+      "idle_vehicles": 8,
+      "total_delay": 1372
+    },
+    {
+      "step": 290,
+      "active_vehicles": 23,
+      "idle_vehicles": 3,
+      "total_delay": 1430
+    },
+    {
+      "step": 300,
+      "active_vehicles": 27,
+      "idle_vehicles": 10,
+      "total_delay": 1502
+    },
+    {
+      "step": 310,
+      "active_vehicles": 21,
+      "idle_vehicles": 6,
+      "total_delay": 1566
+    },
+    {
+      "step": 320,
+      "active_vehicles": 22,
+      "idle_vehicles": 5,
+      "total_delay": 1630
+    },
+    {
+      "step": 330,
+      "active_vehicles": 23,
+      "idle_vehicles": 5,
+      "total_delay": 1705
+    },
+    {
+      "step": 340,
+      "active_vehicles": 22,
+      "idle_vehicles": 8,
+      "total_delay": 1761
+    },
+    {
+      "step": 350,
+      "active_vehicles": 20,
+      "idle_vehicles": 10,
+      "total_delay": 1845
+    },
+    {
+      "step": 360,
+      "active_vehicles": 20,
+      "idle_vehicles": 6,
+      "total_delay": 1902
+    },
+    {
+      "step": 370,
+      "active_vehicles": 18,
+      "idle_vehicles": 10,
+      "total_delay": 1963
+    },
+    {
+      "step": 380,
+      "active_vehicles": 22,
+      "idle_vehicles": 3,
+      "total_delay": 2015
+    },
+    {
+      "step": 390,
+      "active_vehicles": 15,
+      "idle_vehicles": 4,
+      "total_delay": 2057
+    },
+    {
+      "step": 400,
+      "active_vehicles": 16,
+      "idle_vehicles": 3,
+      "total_delay": 2104
+    },
+    {
+      "step": 410,
+      "active_vehicles": 20,
+      "idle_vehicles": 6,
+      "total_delay": 2153
+    },
+    {
+      "step": 420,
+      "active_vehicles": 20,
+      "idle_vehicles": 8,
+      "total_delay": 2215
+    },
+    {
+      "step": 430,
+      "active_vehicles": 24,
+      "idle_vehicles": 6,
+      "total_delay": 2259
+    },
+    {
+      "step": 440,
+      "active_vehicles": 26,
+      "idle_vehicles": 10,
+      "total_delay": 2351
+    },
+    {
+      "step": 450,
+      "active_vehicles": 22,
+      "idle_vehicles": 5,
+      "total_delay": 2427
+    },
+    {
+      "step": 460,
+      "active_vehicles": 23,
+      "idle_vehicles": 4,
+      "total_delay": 2462
+    },
+    {
+      "step": 470,
+      "active_vehicles": 29,
+      "idle_vehicles": 12,
+      "total_delay": 2531
+    },
+    {
+      "step": 480,
+      "active_vehicles": 26,
+      "idle_vehicles": 1,
+      "total_delay": 2567
+    },
+    {
+      "step": 490,
+      "active_vehicles": 24,
+      "idle_vehicles": 5,
+      "total_delay": 2612
+    },
+    {
+      "step": 500,
+      "active_vehicles": 24,
+      "idle_vehicles": 9,
+      "total_delay": 2682
+    },
+    {
+      "step": 510,
+      "active_vehicles": 18,
+      "idle_vehicles": 2,
+      "total_delay": 2714
+    },
+    {
+      "step": 520,
+      "active_vehicles": 24,
+      "idle_vehicles": 9,
+      "total_delay": 2772
+    },
+    {
+      "step": 530,
+      "active_vehicles": 21,
+      "idle_vehicles": 8,
+      "total_delay": 2872
+    },
+    {
+      "step": 540,
+      "active_vehicles": 23,
+      "idle_vehicles": 9,
+      "total_delay": 2949
+    },
+    {
+      "step": 550,
+      "active_vehicles": 25,
+      "idle_vehicles": 5,
+      "total_delay": 3037
+    },
+    {
+      "step": 560,
+      "active_vehicles": 25,
+      "idle_vehicles": 7,
+      "total_delay": 3093
+    },
+    {
+      "step": 570,
+      "active_vehicles": 30,
+      "idle_vehicles": 10,
+      "total_delay": 3189
+    },
+    {
+      "step": 580,
+      "active_vehicles": 31,
+      "idle_vehicles": 12,
+      "total_delay": 3315
+    },
+    {
+      "step": 590,
+      "active_vehicles": 24,
+      "idle_vehicles": 4,
+      "total_delay": 3366
+    },
+    {
+      "step": 600,
+      "active_vehicles": 27,
+      "idle_vehicles": 11,
+      "total_delay": 3451
+    },
+    {
+      "step": 610,
+      "active_vehicles": 28,
+      "idle_vehicles": 10,
+      "total_delay": 3564
+    },
+    {
+      "step": 620,
+      "active_vehicles": 30,
+      "idle_vehicles": 13,
+      "total_delay": 3692
+    },
+    {
+      "step": 630,
+      "active_vehicles": 30,
+      "idle_vehicles": 5,
+      "total_delay": 3768
+    },
+    {
+      "step": 640,
+      "active_vehicles": 30,
+      "idle_vehicles": 16,
+      "total_delay": 3874
+    },
+    {
+      "step": 650,
+      "active_vehicles": 31,
+      "idle_vehicles": 7,
+      "total_delay": 3975
+    },
+    {
+      "step": 660,
+      "active_vehicles": 26,
+      "idle_vehicles": 7,
+      "total_delay": 4046
+    },
+    {
+      "step": 670,
+      "active_vehicles": 29,
+      "idle_vehicles": 5,
+      "total_delay": 4136
+    },
+    {
+      "step": 680,
+      "active_vehicles": 24,
+      "idle_vehicles": 8,
+      "total_delay": 4210
+    },
+    {
+      "step": 690,
+      "active_vehicles": 24,
+      "idle_vehicles": 11,
+      "total_delay": 4287
+    },
+    {
+      "step": 700,
+      "active_vehicles": 22,
+      "idle_vehicles": 6,
+      "total_delay": 4377
+    },
+    {
+      "step": 710,
+      "active_vehicles": 23,
+      "idle_vehicles": 7,
+      "total_delay": 4463
+    },
+    {
+      "step": 720,
+      "active_vehicles": 28,
+      "idle_vehicles": 5,
+      "total_delay": 4518
+    },
+    {
+      "step": 730,
+      "active_vehicles": 25,
+      "idle_vehicles": 5,
+      "total_delay": 4565
+    },
+    {
+      "step": 740,
+      "active_vehicles": 26,
+      "idle_vehicles": 15,
+      "total_delay": 4666
+    },
+    {
+      "step": 750,
+      "active_vehicles": 26,
+      "idle_vehicles": 5,
+      "total_delay": 4747
+    },
+    {
+      "step": 760,
+      "active_vehicles": 25,
+      "idle_vehicles": 8,
+      "total_delay": 4809
+    },
+    {
+      "step": 770,
+      "active_vehicles": 26,
+      "idle_vehicles": 4,
+      "total_delay": 4873
+    },
+    {
+      "step": 780,
+      "active_vehicles": 22,
+      "idle_vehicles": 6,
+      "total_delay": 4931
+    },
+    {
+      "step": 790,
+      "active_vehicles": 22,
+      "idle_vehicles": 7,
+      "total_delay": 5008
+    },
+    {
+      "step": 800,
+      "active_vehicles": 21,
+      "idle_vehicles": 6,
+      "total_delay": 5087
+    },
+    {
+      "step": 810,
+      "active_vehicles": 23,
+      "idle_vehicles": 5,
+      "total_delay": 5180
+    },
+    {
+      "step": 820,
+      "active_vehicles": 25,
+      "idle_vehicles": 7,
+      "total_delay": 5266
+    },
+    {
+      "step": 830,
+      "active_vehicles": 23,
+      "idle_vehicles": 4,
+      "total_delay": 5316
+    },
+    {
+      "step": 840,
+      "active_vehicles": 31,
+      "idle_vehicles": 9,
+      "total_delay": 5410
+    },
+    {
+      "step": 850,
+      "active_vehicles": 27,
+      "idle_vehicles": 5,
+      "total_delay": 5464
+    },
+    {
+      "step": 860,
+      "active_vehicles": 31,
+      "idle_vehicles": 10,
+      "total_delay": 5535
+    },
+    {
+      "step": 870,
+      "active_vehicles": 29,
+      "idle_vehicles": 8,
+      "total_delay": 5626
+    },
+    {
+      "step": 880,
+      "active_vehicles": 28,
+      "idle_vehicles": 4,
+      "total_delay": 5690
+    },
+    {
+      "step": 890,
+      "active_vehicles": 28,
+      "idle_vehicles": 7,
+      "total_delay": 5793
+    },
+    {
+      "step": 900,
+      "active_vehicles": 28,
+      "idle_vehicles": 7,
+      "total_delay": 5866
+    },
+    {
+      "step": 910,
+      "active_vehicles": 31,
+      "idle_vehicles": 12,
+      "total_delay": 5976
+    },
+    {
+      "step": 920,
+      "active_vehicles": 33,
+      "idle_vehicles": 10,
+      "total_delay": 6077
+    },
+    {
+      "step": 930,
+      "active_vehicles": 32,
+      "idle_vehicles": 12,
+      "total_delay": 6181
+    },
+    {
+      "step": 940,
+      "active_vehicles": 27,
+      "idle_vehicles": 3,
+      "total_delay": 6250
+    },
+    {
+      "step": 950,
+      "active_vehicles": 28,
+      "idle_vehicles": 11,
+      "total_delay": 6331
+    },
+    {
+      "step": 960,
+      "active_vehicles": 24,
+      "idle_vehicles": 9,
+      "total_delay": 6440
+    },
+    {
+      "step": 970,
+      "active_vehicles": 27,
+      "idle_vehicles": 4,
+      "total_delay": 6490
+    },
+    {
+      "step": 980,
+      "active_vehicles": 27,
+      "idle_vehicles": 7,
+      "total_delay": 6551
+    },
+    {
+      "step": 990,
+      "active_vehicles": 26,
+      "idle_vehicles": 7,
+      "total_delay": 6633
+    },
+    {
+      "step": 1000,
+      "active_vehicles": 24,
+      "idle_vehicles": 4,
+      "total_delay": 6685
+    },
+    {
+      "step": 1010,
+      "active_vehicles": 27,
+      "idle_vehicles": 11,
+      "total_delay": 6745
+    },
+    {
+      "step": 1020,
+      "active_vehicles": 30,
+      "idle_vehicles": 12,
+      "total_delay": 6839
+    },
+    {
+      "step": 1030,
+      "active_vehicles": 25,
+      "idle_vehicles": 6,
+      "total_delay": 6912
+    },
+    {
+      "step": 1040,
+      "active_vehicles": 27,
+      "idle_vehicles": 14,
+      "total_delay": 7009
+    },
+    {
+      "step": 1050,
+      "active_vehicles": 25,
+      "idle_vehicles": 4,
+      "total_delay": 7086
+    },
+    {
+      "step": 1060,
+      "active_vehicles": 29,
+      "idle_vehicles": 5,
+      "total_delay": 7154
+    },
+    {
+      "step": 1070,
+      "active_vehicles": 28,
+      "idle_vehicles": 11,
+      "total_delay": 7249
+    },
+    {
+      "step": 1080,
+      "active_vehicles": 19,
+      "idle_vehicles": 2,
+      "total_delay": 7319
+    },
+    {
+      "step": 1090,
+      "active_vehicles": 24,
+      "idle_vehicles": 7,
+      "total_delay": 7388
+    },
+    {
+      "step": 1100,
+      "active_vehicles": 27,
+      "idle_vehicles": 6,
+      "total_delay": 7421
+    },
+    {
+      "step": 1110,
+      "active_vehicles": 24,
+      "idle_vehicles": 7,
+      "total_delay": 7478
+    },
+    {
+      "step": 1120,
+      "active_vehicles": 24,
+      "idle_vehicles": 5,
+      "total_delay": 7549
+    },
+    {
+      "step": 1130,
+      "active_vehicles": 28,
+      "idle_vehicles": 12,
+      "total_delay": 7651
+    },
+    {
+      "step": 1140,
+      "active_vehicles": 29,
+      "idle_vehicles": 13,
+      "total_delay": 7795
+    },
+    {
+      "step": 1150,
+      "active_vehicles": 28,
+      "idle_vehicles": 10,
+      "total_delay": 7895
+    },
+    {
+      "step": 1160,
+      "active_vehicles": 25,
+      "idle_vehicles": 7,
+      "total_delay": 7984
+    },
+    {
+      "step": 1170,
+      "active_vehicles": 22,
+      "idle_vehicles": 10,
+      "total_delay": 8048
+    },
+    {
+      "step": 1180,
+      "active_vehicles": 26,
+      "idle_vehicles": 12,
+      "total_delay": 8164
+    },
+    {
+      "step": 1190,
+      "active_vehicles": 26,
+      "idle_vehicles": 10,
+      "total_delay": 8247
+    },
+    {
+      "step": 1200,
+      "active_vehicles": 28,
+      "idle_vehicles": 16,
+      "total_delay": 8390
+    },
+    {
+      "step": 1210,
+      "active_vehicles": 26,
+      "idle_vehicles": 7,
+      "total_delay": 8493
+    },
+    {
+      "step": 1220,
+      "active_vehicles": 27,
+      "idle_vehicles": 7,
+      "total_delay": 8577
+    },
+    {
+      "step": 1230,
+      "active_vehicles": 27,
+      "idle_vehicles": 8,
+      "total_delay": 8707
+    },
+    {
+      "step": 1240,
+      "active_vehicles": 24,
+      "idle_vehicles": 7,
+      "total_delay": 8768
+    },
+    {
+      "step": 1250,
+      "active_vehicles": 29,
+      "idle_vehicles": 12,
+      "total_delay": 8847
+    },
+    {
+      "step": 1260,
+      "active_vehicles": 29,
+      "idle_vehicles": 8,
+      "total_delay": 8935
+    },
+    {
+      "step": 1270,
+      "active_vehicles": 26,
+      "idle_vehicles": 9,
+      "total_delay": 9044
+    },
+    {
+      "step": 1280,
+      "active_vehicles": 30,
+      "idle_vehicles": 16,
+      "total_delay": 9189
+    },
+    {
+      "step": 1290,
+      "active_vehicles": 27,
+      "idle_vehicles": 15,
+      "total_delay": 9331
+    },
+    {
+      "step": 1300,
+      "active_vehicles": 29,
+      "idle_vehicles": 7,
+      "total_delay": 9410
+    },
+    {
+      "step": 1310,
+      "active_vehicles": 30,
+      "idle_vehicles": 10,
+      "total_delay": 9487
+    },
+    {
+      "step": 1320,
+      "active_vehicles": 23,
+      "idle_vehicles": 8,
+      "total_delay": 9550
+    },
+    {
+      "step": 1330,
+      "active_vehicles": 29,
+      "idle_vehicles": 7,
+      "total_delay": 9642
+    },
+    {
+      "step": 1340,
+      "active_vehicles": 27,
+      "idle_vehicles": 6,
+      "total_delay": 9698
+    },
+    {
+      "step": 1350,
+      "active_vehicles": 29,
+      "idle_vehicles": 9,
+      "total_delay": 9760
+    },
+    {
+      "step": 1360,
+      "active_vehicles": 25,
+      "idle_vehicles": 7,
+      "total_delay": 9835
+    },
+    {
+      "step": 1370,
+      "active_vehicles": 27,
+      "idle_vehicles": 4,
+      "total_delay": 9894
+    },
+    {
+      "step": 1380,
+      "active_vehicles": 24,
+      "idle_vehicles": 6,
+      "total_delay": 9961
+    },
+    {
+      "step": 1390,
+      "active_vehicles": 25,
+      "idle_vehicles": 1,
+      "total_delay": 10015
+    },
+    {
+      "step": 1400,
+      "active_vehicles": 25,
+      "idle_vehicles": 1,
+      "total_delay": 10046
+    },
+    {
+      "step": 1410,
+      "active_vehicles": 24,
+      "idle_vehicles": 10,
+      "total_delay": 10090
+    },
+    {
+      "step": 1420,
+      "active_vehicles": 24,
+      "idle_vehicles": 8,
+      "total_delay": 10165
+    },
+    {
+      "step": 1430,
+      "active_vehicles": 21,
+      "idle_vehicles": 6,
+      "total_delay": 10243
+    },
+    {
+      "step": 1440,
+      "active_vehicles": 26,
+      "idle_vehicles": 10,
+      "total_delay": 10312
+    },
+    {
+      "step": 1450,
+      "active_vehicles": 23,
+      "idle_vehicles": 6,
+      "total_delay": 10415
+    },
+    {
+      "step": 1460,
+      "active_vehicles": 30,
+      "idle_vehicles": 6,
+      "total_delay": 10459
+    },
+    {
+      "step": 1470,
+      "active_vehicles": 27,
+      "idle_vehicles": 11,
+      "total_delay": 10543
+    },
+    {
+      "step": 1480,
+      "active_vehicles": 27,
+      "idle_vehicles": 12,
+      "total_delay": 10624
+    },
+    {
+      "step": 1490,
+      "active_vehicles": 30,
+      "idle_vehicles": 8,
+      "total_delay": 10747
+    },
+    {
+      "step": 1500,
+      "active_vehicles": 28,
+      "idle_vehicles": 9,
+      "total_delay": 10832
+    },
+    {
+      "step": 1510,
+      "active_vehicles": 29,
+      "idle_vehicles": 5,
+      "total_delay": 10927
+    },
+    {
+      "step": 1520,
+      "active_vehicles": 22,
+      "idle_vehicles": 8,
+      "total_delay": 10993
+    },
+    {
+      "step": 1530,
+      "active_vehicles": 22,
+      "idle_vehicles": 10,
+      "total_delay": 11060
+    },
+    {
+      "step": 1540,
+      "active_vehicles": 25,
+      "idle_vehicles": 9,
+      "total_delay": 11150
+    },
+    {
+      "step": 1550,
+      "active_vehicles": 27,
+      "idle_vehicles": 2,
+      "total_delay": 11237
+    },
+    {
+      "step": 1560,
+      "active_vehicles": 28,
+      "idle_vehicles": 7,
+      "total_delay": 11297
+    },
+    {
+      "step": 1570,
+      "active_vehicles": 25,
+      "idle_vehicles": 8,
+      "total_delay": 11379
+    },
+    {
+      "step": 1580,
+      "active_vehicles": 28,
+      "idle_vehicles": 7,
+      "total_delay": 11430
+    },
+    {
+      "step": 1590,
+      "active_vehicles": 25,
+      "idle_vehicles": 7,
+      "total_delay": 11510
+    },
+    {
+      "step": 1600,
+      "active_vehicles": 25,
+      "idle_vehicles": 9,
+      "total_delay": 11585
+    },
+    {
+      "step": 1610,
+      "active_vehicles": 25,
+      "idle_vehicles": 4,
+      "total_delay": 11643
+    },
+    {
+      "step": 1620,
+      "active_vehicles": 28,
+      "idle_vehicles": 8,
+      "total_delay": 11727
+    },
+    {
+      "step": 1630,
+      "active_vehicles": 23,
+      "idle_vehicles": 8,
+      "total_delay": 11798
+    },
+    {
+      "step": 1640,
+      "active_vehicles": 25,
+      "idle_vehicles": 9,
+      "total_delay": 11871
+    },
+    {
+      "step": 1650,
+      "active_vehicles": 27,
+      "idle_vehicles": 13,
+      "total_delay": 11982
+    },
+    {
+      "step": 1660,
+      "active_vehicles": 24,
+      "idle_vehicles": 8,
+      "total_delay": 12071
+    },
+    {
+      "step": 1670,
+      "active_vehicles": 28,
+      "idle_vehicles": 7,
+      "total_delay": 12164
+    },
+    {
+      "step": 1680,
+      "active_vehicles": 27,
+      "idle_vehicles": 5,
+      "total_delay": 12207
+    },
+    {
+      "step": 1690,
+      "active_vehicles": 25,
+      "idle_vehicles": 12,
+      "total_delay": 12268
+    },
+    {
+      "step": 1700,
+      "active_vehicles": 29,
+      "idle_vehicles": 9,
+      "total_delay": 12361
+    },
+    {
+      "step": 1710,
+      "active_vehicles": 31,
+      "idle_vehicles": 4,
+      "total_delay": 12450
+    },
+    {
+      "step": 1720,
+      "active_vehicles": 30,
+      "idle_vehicles": 4,
+      "total_delay": 12508
+    },
+    {
+      "step": 1730,
+      "active_vehicles": 29,
+      "idle_vehicles": 8,
+      "total_delay": 12556
+    },
+    {
+      "step": 1740,
+      "active_vehicles": 25,
+      "idle_vehicles": 8,
+      "total_delay": 12624
+    },
+    {
+      "step": 1750,
+      "active_vehicles": 28,
+      "idle_vehicles": 6,
+      "total_delay": 12702
+    },
+    {
+      "step": 1760,
+      "active_vehicles": 28,
+      "idle_vehicles": 5,
+      "total_delay": 12762
+    },
+    {
+      "step": 1770,
+      "active_vehicles": 25,
+      "idle_vehicles": 7,
+      "total_delay": 12863
+    },
+    {
+      "step": 1780,
+      "active_vehicles": 24,
+      "idle_vehicles": 3,
+      "total_delay": 12926
+    },
+    {
+      "step": 1790,
+      "active_vehicles": 25,
+      "idle_vehicles": 8,
+      "total_delay": 12994
+    },
+    {
+      "step": 1800,
+      "active_vehicles": 23,
+      "idle_vehicles": 6,
+      "total_delay": 13068
+    },
+    {
+      "step": 1810,
+      "active_vehicles": 28,
+      "idle_vehicles": 5,
+      "total_delay": 13122
+    },
+    {
+      "step": 1820,
+      "active_vehicles": 25,
+      "idle_vehicles": 10,
+      "total_delay": 13235
+    },
+    {
+      "step": 1830,
+      "active_vehicles": 29,
+      "idle_vehicles": 11,
+      "total_delay": 13355
+    },
+    {
+      "step": 1840,
+      "active_vehicles": 29,
+      "idle_vehicles": 5,
+      "total_delay": 13415
+    },
+    {
+      "step": 1850,
+      "active_vehicles": 27,
+      "idle_vehicles": 8,
+      "total_delay": 13488
+    },
+    {
+      "step": 1860,
+      "active_vehicles": 25,
+      "idle_vehicles": 7,
+      "total_delay": 13565
+    },
+    {
+      "step": 1870,
+      "active_vehicles": 32,
+      "idle_vehicles": 9,
+      "total_delay": 13653
+    },
+    {
+      "step": 1880,
+      "active_vehicles": 32,
+      "idle_vehicles": 6,
+      "total_delay": 13727
+    },
+    {
+      "step": 1890,
+      "active_vehicles": 34,
+      "idle_vehicles": 11,
+      "total_delay": 13801
+    },
+    {
+      "step": 1900,
+      "active_vehicles": 33,
+      "idle_vehicles": 5,
+      "total_delay": 13909
+    },
+    {
+      "step": 1910,
+      "active_vehicles": 25,
+      "idle_vehicles": 4,
+      "total_delay": 13972
+    },
+    {
+      "step": 1920,
+      "active_vehicles": 28,
+      "idle_vehicles": 7,
+      "total_delay": 14044
+    },
+    {
+      "step": 1930,
+      "active_vehicles": 28,
+      "idle_vehicles": 8,
+      "total_delay": 14095
+    },
+    {
+      "step": 1940,
+      "active_vehicles": 27,
+      "idle_vehicles": 12,
+      "total_delay": 14201
+    },
+    {
+      "step": 1950,
+      "active_vehicles": 28,
+      "idle_vehicles": 3,
+      "total_delay": 14263
+    },
+    {
+      "step": 1960,
+      "active_vehicles": 26,
+      "idle_vehicles": 7,
+      "total_delay": 14329
+    },
+    {
+      "step": 1970,
+      "active_vehicles": 28,
+      "idle_vehicles": 8,
+      "total_delay": 14412
+    },
+    {
+      "step": 1980,
+      "active_vehicles": 23,
+      "idle_vehicles": 10,
+      "total_delay": 14474
+    },
+    {
+      "step": 1990,
+      "active_vehicles": 24,
+      "idle_vehicles": 8,
+      "total_delay": 14527
+    },
+    {
+      "step": 2000,
+      "active_vehicles": 24,
+      "idle_vehicles": 1,
+      "total_delay": 14561
+    },
+    {
+      "step": 2010,
+      "active_vehicles": 23,
+      "idle_vehicles": 7,
+      "total_delay": 14634
+    },
+    {
+      "step": 2020,
+      "active_vehicles": 16,
+      "idle_vehicles": 1,
+      "total_delay": 14674
+    },
+    {
+      "step": 2030,
+      "active_vehicles": 17,
+      "idle_vehicles": 7,
+      "total_delay": 14693
+    },
+    {
+      "step": 2040,
+      "active_vehicles": 16,
+      "idle_vehicles": 3,
+      "total_delay": 14749
+    },
+    {
+      "step": 2050,
+      "active_vehicles": 17,
+      "idle_vehicles": 3,
+      "total_delay": 14787
+    },
+    {
+      "step": 2060,
+      "active_vehicles": 15,
+      "idle_vehicles": 7,
+      "total_delay": 14838
+    },
+    {
+      "step": 2070,
+      "active_vehicles": 13,
+      "idle_vehicles": 0,
+      "total_delay": 14882
+    },
+    {
+      "step": 2080,
+      "active_vehicles": 16,
+      "idle_vehicles": 7,
+      "total_delay": 14910
+    },
+    {
+      "step": 2090,
+      "active_vehicles": 18,
+      "idle_vehicles": 4,
+      "total_delay": 14972
+    },
+    {
+      "step": 2100,
+      "active_vehicles": 15,
+      "idle_vehicles": 6,
+      "total_delay": 15003
+    },
+    {
+      "step": 2110,
+      "active_vehicles": 11,
+      "idle_vehicles": 5,
+      "total_delay": 15043
+    },
+    {
+      "step": 2120,
+      "active_vehicles": 10,
+      "idle_vehicles": 1,
+      "total_delay": 15074
+    },
+    {
+      "step": 2130,
+      "active_vehicles": 12,
+      "idle_vehicles": 6,
+      "total_delay": 15107
+    },
+    {
+      "step": 2140,
+      "active_vehicles": 10,
+      "idle_vehicles": 3,
+      "total_delay": 15176
+    },
+    {
+      "step": 2150,
+      "active_vehicles": 9,
+      "idle_vehicles": 1,
+      "total_delay": 15183
+    },
+    {
+      "step": 2160,
+      "active_vehicles": 12,
+      "idle_vehicles": 7,
+      "total_delay": 15233
+    },
+    {
+      "step": 2170,
+      "active_vehicles": 9,
+      "idle_vehicles": 1,
+      "total_delay": 15277
+    },
+    {
+      "step": 2180,
+      "active_vehicles": 11,
+      "idle_vehicles": 5,
+      "total_delay": 15309
+    },
+    {
+      "step": 2190,
+      "active_vehicles": 9,
+      "idle_vehicles": 6,
+      "total_delay": 15364
+    },
+    {
+      "step": 2200,
+      "active_vehicles": 10,
+      "idle_vehicles": 1,
+      "total_delay": 15399
+    },
+    {
+      "step": 2210,
+      "active_vehicles": 11,
+      "idle_vehicles": 2,
+      "total_delay": 15419
+    },
+    {
+      "step": 2220,
+      "active_vehicles": 7,
+      "idle_vehicles": 1,
+      "total_delay": 15445
+    },
+    {
+      "step": 2230,
+      "active_vehicles": 9,
+      "idle_vehicles": 3,
+      "total_delay": 15460
+    },
+    {
+      "step": 2240,
+      "active_vehicles": 7,
+      "idle_vehicles": 4,
+      "total_delay": 15486
+    },
+    {
+      "step": 2250,
+      "active_vehicles": 10,
+      "idle_vehicles": 2,
+      "total_delay": 15503
+    },
+    {
+      "step": 2260,
+      "active_vehicles": 10,
+      "idle_vehicles": 1,
+      "total_delay": 15529
+    },
+    {
+      "step": 2270,
+      "active_vehicles": 8,
+      "idle_vehicles": 1,
+      "total_delay": 15556
+    },
+    {
+      "step": 2280,
+      "active_vehicles": 8,
+      "idle_vehicles": 1,
+      "total_delay": 15573
+    },
+    {
+      "step": 2290,
+      "active_vehicles": 9,
+      "idle_vehicles": 3,
+      "total_delay": 15592
+    },
+    {
+      "step": 2300,
+      "active_vehicles": 9,
+      "idle_vehicles": 1,
+      "total_delay": 15611
+    },
+    {
+      "step": 2310,
+      "active_vehicles": 8,
+      "idle_vehicles": 1,
+      "total_delay": 15621
+    },
+    {
+      "step": 2320,
+      "active_vehicles": 8,
+      "idle_vehicles": 2,
+      "total_delay": 15644
+    },
+    {
+      "step": 2330,
+      "active_vehicles": 7,
+      "idle_vehicles": 2,
+      "total_delay": 15666
+    },
+    {
+      "step": 2340,
+      "active_vehicles": 9,
+      "idle_vehicles": 2,
+      "total_delay": 15677
+    },
+    {
+      "step": 2350,
+      "active_vehicles": 6,
+      "idle_vehicles": 1,
+      "total_delay": 15697
+    },
+    {
+      "step": 2360,
+      "active_vehicles": 7,
+      "idle_vehicles": 3,
+      "total_delay": 15722
+    },
+    {
+      "step": 2370,
+      "active_vehicles": 7,
+      "idle_vehicles": 1,
+      "total_delay": 15745
+    },
+    {
+      "step": 2380,
+      "active_vehicles": 9,
+      "idle_vehicles": 0,
+      "total_delay": 15759
+    },
+    {
+      "step": 2390,
+      "active_vehicles": 9,
+      "idle_vehicles": 4,
+      "total_delay": 15775
+    },
+    {
+      "step": 2400,
+      "active_vehicles": 8,
+      "idle_vehicles": 0,
+      "total_delay": 15794
+    },
+    {
+      "step": 2410,
+      "active_vehicles": 7,
+      "idle_vehicles": 2,
+      "total_delay": 15819
+    },
+    {
+      "step": 2420,
+      "active_vehicles": 7,
+      "idle_vehicles": 5,
+      "total_delay": 15849
+    },
+    {
+      "step": 2430,
+      "active_vehicles": 7,
+      "idle_vehicles": 0,
+      "total_delay": 15872
+    },
+    {
+      "step": 2440,
+      "active_vehicles": 9,
+      "idle_vehicles": 4,
+      "total_delay": 15890
+    },
+    {
+      "step": 2450,
+      "active_vehicles": 6,
+      "idle_vehicles": 1,
+      "total_delay": 15916
+    },
+    {
+      "step": 2460,
+      "active_vehicles": 8,
+      "idle_vehicles": 2,
+      "total_delay": 15935
+    },
+    {
+      "step": 2470,
+      "active_vehicles": 7,
+      "idle_vehicles": 0,
+      "total_delay": 15942
+    },
+    {
+      "step": 2480,
+      "active_vehicles": 9,
+      "idle_vehicles": 2,
+      "total_delay": 15953
+    },
+    {
+      "step": 2490,
+      "active_vehicles": 8,
+      "idle_vehicles": 5,
+      "total_delay": 15967
+    },
+    {
+      "step": 2500,
+      "active_vehicles": 3,
+      "idle_vehicles": 1,
+      "total_delay": 15987
+    },
+    {
+      "step": 2510,
+      "active_vehicles": 4,
+      "idle_vehicles": 0,
+      "total_delay": 15991
+    },
+    {
+      "step": 2520,
+      "active_vehicles": 4,
+      "idle_vehicles": 0,
+      "total_delay": 16001
+    },
+    {
+      "step": 2530,
+      "active_vehicles": 3,
+      "idle_vehicles": 1,
+      "total_delay": 16009
+    },
+    {
+      "step": 2540,
+      "active_vehicles": 4,
+      "idle_vehicles": 0,
+      "total_delay": 16012
+    },
+    {
+      "step": 2550,
+      "active_vehicles": 6,
+      "idle_vehicles": 2,
+      "total_delay": 16023
+    },
+    {
+      "step": 2560,
+      "active_vehicles": 3,
+      "idle_vehicles": 0,
+      "total_delay": 16031
+    },
+    {
+      "step": 2570,
+      "active_vehicles": 3,
+      "idle_vehicles": 0,
+      "total_delay": 16035
+    },
+    {
+      "step": 2580,
+      "active_vehicles": 4,
+      "idle_vehicles": 1,
+      "total_delay": 16043
+    },
+    {
+      "step": 2590,
+      "active_vehicles": 3,
+      "idle_vehicles": 1,
+      "total_delay": 16053
+    },
+    {
+      "step": 2600,
+      "active_vehicles": 4,
+      "idle_vehicles": 0,
+      "total_delay": 16059
+    },
+    {
+      "step": 2610,
+      "active_vehicles": 5,
+      "idle_vehicles": 0,
+      "total_delay": 16069
+    },
+    {
+      "step": 2620,
+      "active_vehicles": 4,
+      "idle_vehicles": 1,
+      "total_delay": 16083
+    },
+    {
+      "step": 2630,
+      "active_vehicles": 3,
+      "idle_vehicles": 1,
+      "total_delay": 16088
+    },
+    {
+      "step": 2640,
+      "active_vehicles": 2,
+      "idle_vehicles": 2,
+      "total_delay": 16096
+    },
+    {
+      "step": 2650,
+      "active_vehicles": 2,
+      "idle_vehicles": 1,
+      "total_delay": 16108
+    },
+    {
+      "step": 2660,
+      "active_vehicles": 3,
+      "idle_vehicles": 2,
+      "total_delay": 16116
+    },
+    {
+      "step": 2670,
+      "active_vehicles": 3,
+      "idle_vehicles": 0,
+      "total_delay": 16130
+    },
+    {
+      "step": 2680,
+      "active_vehicles": 4,
+      "idle_vehicles": 0,
+      "total_delay": 16139
+    },
+    {
+      "step": 2690,
+      "active_vehicles": 2,
+      "idle_vehicles": 2,
+      "total_delay": 16155
+    },
+    {
+      "step": 2700,
+      "active_vehicles": 2,
+      "idle_vehicles": 1,
+      "total_delay": 16164
+    },
+    {
+      "step": 2710,
+      "active_vehicles": 3,
+      "idle_vehicles": 0,
+      "total_delay": 16167
+    },
+    {
+      "step": 2720,
+      "active_vehicles": 5,
+      "idle_vehicles": 1,
+      "total_delay": 16171
+    },
+    {
+      "step": 2730,
+      "active_vehicles": 8,
+      "idle_vehicles": 1,
+      "total_delay": 16179
+    },
+    {
+      "step": 2740,
+      "active_vehicles": 4,
+      "idle_vehicles": 0,
+      "total_delay": 16184
+    },
+    {
+      "step": 2750,
+      "active_vehicles": 1,
+      "idle_vehicles": 0,
+      "total_delay": 16184
+    }
+  ]
+}
